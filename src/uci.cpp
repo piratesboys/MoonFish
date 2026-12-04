@@ -7,7 +7,7 @@ int UciLoop() {
     while (std::getline(std::cin, command)) {
 
         if (command == "uci") {
-            std::cout << "id name MoonFish" << std::endl;
+            std::cout << "id name VoidFish" << std::endl;
             std::cout << "id author piratesboys" << std::endl;
             std::cout << "uciok" << std::endl;
         }
