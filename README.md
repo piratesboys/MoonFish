@@ -1,6 +1,6 @@
 ## VoidFish
 
-MoonFish is a chess engine created in C++; it is aggressive and uses evaluation functions, negamax, and alphabeta, which is classic for a chess engine.
+VoidFish is a chess engine created in C++; it is aggressive and uses evaluation functions, negamax, and alphabeta, which is classic for a chess engine.
 
 ```project structure
 project/
